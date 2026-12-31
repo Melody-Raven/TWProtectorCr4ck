@@ -15,8 +15,8 @@
 
 | 文件名 | 描述 | 内容详情 |
 | :--- | :--- | :--- |
-| **TWProtectorCr4ck.zip** | ✅ Crack 好的成品 | 直接使用 |
-| **TWProtectorUnpark.zip** | ⚠️ Unpark 好的源文件 可以使用dnSpyCE查看 | 包含以下组件：<br>- `TWProtector.dll`<br>- `TWProtector.Core.dll`<br>- `TWProtector.CLI.dll` |
+| **TWProtectorCr4ck.zip** |  Crack 好的成品 | 直接使用 |
+| **TWProtectorUnpark.zip** |  Unpark 好的源文件 可以使用dnSpyCE查看 | 包含以下组件：<br>- `TWProtector.dll`<br>- `TWProtector.Core.dll`<br>- `TWProtector.CLI.dll` |
 
 ---
 
